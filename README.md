@@ -1,0 +1,2 @@
+# ROCKY_AI_ASSISTANT
+my first python AI ASSISTANT PROJECT
